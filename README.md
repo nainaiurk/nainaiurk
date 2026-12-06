@@ -15,10 +15,10 @@
 
 ### 🔬 About me
 
-I design PCBs, write firmware on bare metal, FreeRTOS and Zephyr, and fit machine learning onto microcontrollers. My PhD research at the University of North Texas is in digital health: ECG and PPG sensing with embedded hardware and on-device AI.
+I design PCBs, write firmware on bare metal, FreeRTOS and Zephyr, and fit machine learning onto microcontrollers. My PhD research at the University of North Texas is in digital health: wearable sensing devices built with embedded hardware and on-device AI.
 
 - 🎓 PhD student in CSE at UNT, researching on Digital Health
-- 🧩 Writing a [MAX30003 ECG driver for Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pull/126489)
+- 🧩 Writing a [MAX30003 biosensor driver for Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pull/126489)
 - 📐 Previously wrote PCB and PCBA design guides for JLCPCB
 - 🌊 Built control electronics for an autonomous underwater robot and an electric vehicle
 
